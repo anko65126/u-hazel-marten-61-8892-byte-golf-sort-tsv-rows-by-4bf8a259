@@ -1,0 +1,13 @@
+# Byte Golf: Sort TSV Rows by Column Two
+
+[![make.fun bounty](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259/anko65126/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259/anko65126/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259)
+
+## Run it
+
+```bash
+node main.ts
+```
+
+Built for [make.fun](https://make.fun/?ref=m2a7shmr&campaign=u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259).
